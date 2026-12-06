@@ -4,7 +4,7 @@ Plantillas abiertas de [n8n](https://n8n.io) para que clínicas veterinarias y p
 
 Hecho en Cochabamba, Bolivia, pensado para negocios pequeños de Latinoamérica que no tienen acceso a software de gestión veterinaria accesible y en español.
 
-> **Estado:** proyecto en etapa temprana. El sistema está funcionando en una clínica piloto en Cochabamba. Las plantillas de este repositorio son una versión generalizada y sin datos reales de clientes.
+> **Estado:** proyecto en etapa de desarrollo y prueba. Las plantillas de este repositorio son una versión generalizada y sin datos reales de clientes.
 
 ## ¿Qué hace?
 
@@ -58,6 +58,6 @@ MIT — puedes usarlo, modificarlo y distribuirlo libremente. Ver [LICENSE](LICE
 
 Open-source [n8n](https://n8n.io) templates that let small veterinary clinics and pet shops send **automated WhatsApp reminders** (vaccinations, deworming, check-ups) to pet owners, using Google Sheets and the official WhatsApp Business Cloud API.
 
-Built in Cochabamba, Bolivia, for small Latin American businesses that lack affordable, Spanish-language clinic management software. Early-stage project: currently running at one pilot clinic. Templates here are generalized and contain no real client data.
+Built in Cochabamba, Bolivia, for small Latin American businesses that lack affordable, Spanish-language clinic management software. Early-stage project, currently in development and testing. Templates here are generalized and contain no real client data.
 
 Author: Armando Reyes
